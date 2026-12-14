@@ -1,0 +1,13 @@
+Tent,initial,total attempts,successful attempts,failed attempts,prop attempts,rear,collect
+CH9/10,50,5,5,0,0.1,low,high
+CH11/12,50,9,9,0,0.18,low,high
+CH7/8,50,4,3,1,0.08,low,high
+CL3/4,50,9,7,2,0.18,low,low
+CL1/2,50,12,12,0,0.24,low,low
+CL5/6,50,9,8,1,0.18,low,low
+MH11/12,50,18,16,2,0.36,high,high
+MH9/10,50,1,1,0,0.02,high,high
+MH7/8,50,7,4,3,0.14,high,high
+ML1/2,50,7,4,3,0.14,high,low
+ML3/4,50,7,4,3,0.14,high,low
+ML5/6,50,12,11,1,0.24,high,low
