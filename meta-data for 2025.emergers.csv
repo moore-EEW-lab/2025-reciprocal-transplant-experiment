@@ -1,0 +1,13 @@
+#### meta-data for 2025.emergers.csv
+### 8 columns, 12 rows excluding the header
+
+## each row corresponds to a block (two tanks)
+## columns
+#Tent - Spatial block consisting of two tanks from the exact same treatment
+#Initial - Initial number of dragonfly larvae in the two tanks in total (25 per tank). Always the same
+#total.attempts - total number of dragonflies that attempted emergence within the block, regardless of whether or not they were successful
+#successful.attempts - total number of dragonflies that successfully completed emergence and were found as winged adults. includes individuals that successfully pulled themselves free and subsequently fell back into the water and drowned
+#failed.attempts - total number of dragonflies that got stuck in their exoskeletons as they were emerging, could not pull themselves free, and died
+#prop.attempts - total number of dragonflies that attempted emergence divided by 50
+#rear - whether the dragonflies were being reared at high elevation or low elevation
+#collect - whether the dragonfly larvae were initially collected from high elevation or low elevation before the experiment
