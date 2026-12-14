@@ -1,0 +1,19 @@
+### meta-data file for 2025.trans.csv
+## 13 columns, 230 rows excluding the header
+
+## each row corresponds to an individual
+
+## columns
+#ID -  unique identifier for each individual
+#Suborder - whether an individual was a dragonfly or a damselfly
+#Date -  date on which the individual was collected
+#Site -  where the individual was reared. Chatfield was the low elevation site, MRS was the high elevation site
+#Species -  Species name of each individual
+#Block -  Each block consisted of two tanks from the treatment combination under a single tent. Because it was impossible to know which tank an individual came from within that tent, we use this blocking factor
+#collect -  whether an individual was collected from low or high elevation as a larva
+#Wing.loading -  an individual's mass divided by the surface area of its wings
+#Reference.darkness -  When taking the mean gray value of each individual, we also took the mean gray value of the white standard behind the individual. this is that value
+#BD.Average -  the average of the mean gray values across 5 points on each individual. the actual darkness of the individual is calculated in the code
+#Flight.time -  the time (seconds) that an individual was able to fly in low oxygen
+#Mass - the mass (g) of na individual
+#Wake.up.time - how long it took for an individual to regain consciousness after a chill coma 
